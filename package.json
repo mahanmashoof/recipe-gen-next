@@ -10,9 +10,11 @@
   },
   "dependencies": {
     "next": "^15.0.0",
+    "onnxruntime-node": "^1.23.2",
+    "openai": "^4.75.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "openai": "^4.75.0"
+    "sharp": "^0.34.5"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

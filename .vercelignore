@@ -1,0 +1,10 @@
+# Exclude Python venv and training data from Vercel uploads
+
+slm/
+training-data/
+
+# Common Python cache directories
+
+**/**pycache**/
+**/\*.pyc
+\*\*/.pytest_cache/
