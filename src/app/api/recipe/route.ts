@@ -40,7 +40,7 @@ Diet type: ${dietType}
 Portions: ${portions}
 Cuisine: ${cuisine}
 
-The recipe should match the ingredients, but doesn't necessarily need to consist only of them. You are free to add more stuff if it results in a better recipe that matches the desired Diet type.
+The recipe should match the ingredients, but doesn't necessarily need to consist only of them. You are free to add more stuff or remove some of them if it results in a better recipe that matches the desired Diet type.
 Try to find the recipe online first. If difficult, you can create one.
 Please provide a recipe with simple and straightforward cooking instructions in json format as follows: title, ingredients: {title, quantity, unitOfMeasurement}, steps without numbers.`;
 
@@ -48,7 +48,7 @@ Please provide a recipe with simple and straightforward cooking instructions in 
     const completion = await openai.chat.completions.create({
       model: "gpt-4o-mini",
       messages: [{ role: "user", content: promptText }],
-      temperature: 0.7,
+      temperature: 0.2,
       max_tokens: maxTokens,
     });
 
